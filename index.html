@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c35">
+  <meta name="description" content="منصة تدريب وإتقان تحليل بيانات الأعمال باستخدام لغة R.">
+  <title>R Mastery Lab | مختبر إتقان R</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/images/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="الصفحة الرئيسية">
+        <span class="brand-mark">R<span>.</span></span>
+        <span class="brand-copy"><strong>R Mastery Lab</strong><small>مختبر إتقان R</small></span>
+      </a>
+      <div class="sidebar-label">مساحة التعلم</div>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <button class="nav-link active" data-page="home"><span class="nav-ico">⌂</span>الرئيسية</button>
+        <button class="nav-link" data-page="library"><span class="nav-ico">▤</span>مكتبة الدوال</button>
+        <button class="nav-link" data-page="practice"><span class="nav-ico">✳</span>التدريب الذكي</button>
+        <button class="nav-link" data-page="exam"><span class="nav-ico">◷</span>محاكاة الاختبار</button>
+        <button class="nav-link" data-page="progress"><span class="nav-ico">▥</span>مستواي ومراجعتي</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="offline-note"><span class="online-dot"></span><span>التقدم محفوظ على هذا الجهاز</span></div>
+        <div class="student-mini"><div class="avatar" id="sideAvatar">ط</div><div class="student-text"><strong id="sideName">طالب</strong><small>ملف محلي</small></div><button class="icon-button" id="editProfile" title="تعديل الاسم">✎</button></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu icon-button" id="mobileMenu" aria-label="فتح القائمة">☰</button>
+        <div class="crumbs"><span>R MASTERY LAB</span><b>/</b><strong id="pageCrumb">الرئيسية</strong></div>
+        <div class="top-actions"><span class="course-tag">تحليل بيانات الأعمال</span><button class="icon-button" id="backupBtn" title="نسخ احتياطي">⇩</button></div>
+      </header>
+      <section class="page-content" id="pageContent" aria-live="polite"></section>
+      <footer class="footer"><span>R Mastery Lab · إصدار تجريبي 0.1</span><span>محتوى تدريبي للمقرر — راجع المحاضرة عند الاختلاف</span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="profileModal" hidden>
+    <form class="profile-modal" id="profileForm">
+      <div class="modal-mark">R<span>.</span></div>
+      <p class="eyebrow">ملف تعلم محلي</p>
+      <h1 id="profileTitle">أهلاً بك في مختبر R</h1>
+      <p class="muted">اكتب اسماً مستعاراً لتمييز تقدمك على هذا الجهاز. لا نطلب بريدك أو كلمة مرورك.</p>
+      <label for="studentName">اسم الطالب المستعار</label>
+      <input id="studentName" maxlength="28" placeholder="مثال: طالب 01" autocomplete="nickname" required>
+      <button class="primary-btn full-btn" type="submit">بدء التعلم <span>←</span></button>
+      <small class="privacy-note">بياناتك تبقى في متصفحك. لن تظهر للطلاب الآخرين.</small>
+    </form>
+  </div>
+  <input type="file" id="restoreInput" accept="application/json,.json" hidden>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

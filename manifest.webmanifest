@@ -1,0 +1,11 @@
+{
+  "name": "R Mastery Lab",
+  "short_name": "R Mastery",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#101c35",
+  "icons": [{"src":"assets/images/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
